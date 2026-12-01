@@ -32,6 +32,15 @@ I enjoy combining creative design with functional development to build meaningfu
 > "Think creatively. Build intelligently. Create something meaningful."
 
 ---
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/rishi-2107(https://github.com/rishi-2107)"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white(https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a> <a href="www.linkedin.com/in/rishi-kesavan-s-b36153326
+"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> </a> <a href= "https://www.instagram.com/rishi_.21_?dmpr=b2c5MzF5eHJyM2Nt"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white(https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> 
+
+\</div>
+---
 
 <img src="https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square(https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square)" >
 
@@ -46,14 +55,6 @@ I enjoy combining creative design with functional development to build meaningfu
 ### Database & Tools
 
 <p> <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode(https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" /> \</p>
-
----
-
-<img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-065F46?style=flat-square(https://img.shields.io/badge/03-FEATURED%20PROJECTS-065F46?style=flat-square)" >
-
-### More Projects Coming Soon
-
-I'm continuously working on new ideas, experiments and web development projects.
 
 ---
 
@@ -76,8 +77,6 @@ I'm continuously working on new ideas, experiments and web development projects.
 <div align="center">
 
 I'm always interested in learning, collaborating and building new things.
-
-
 
 
 **Let's build something extraordinary together.**
