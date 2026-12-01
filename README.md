@@ -37,9 +37,7 @@ I enjoy combining creative design with functional development to build meaningfu
 <a href="https://github.com/rishi-2107(https://github.com/rishi-2107)"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white(https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a> <a href="www.linkedin.com/in/rishi-kesavan-s-b36153326
 "> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> </a> <a href= "https://www.instagram.com/rishi_.21_?dmpr=b2c5MzF5eHJyM2Nt"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white(https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> 
 
-</div>
 ---
-
 <img src="https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square(https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square)" >
 
 ### Frontend Development
@@ -52,10 +50,9 @@ I enjoy combining creative design with functional development to build meaningfu
 
 ### Database & Tools
 
-<p> <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode(https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" /> \</p>
+<p> <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode(https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" /> </p>
 
 ---
-
 <img src="https://img.shields.io/badge/04-GITHUB%20STATISTICS-065F46?style=flat-square(https://img.shields.io/badge/04-GITHUB%20STATISTICS-065F46?style=flat-square)" >
 
 <div align="center">
