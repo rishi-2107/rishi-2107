@@ -34,8 +34,7 @@ I enjoy combining creative design with functional development to build meaningfu
 
 <div align="center">
 
-<a href="https://github.com/rishi-2107(https://github.com/rishi-2107)"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white(https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a> <a href="www.linkedin.com/in/rishi-kesavan-s-b36153326
-"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> </a> <a href= "https://www.instagram.com/rishi_.21_?dmpr=b2c5MzF5eHJyM2Nt"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white(https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> 
+<a href="https://github.com/rishi-2107(https://github.com/rishi-2107)"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white(https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a> <a href="www.linkedin.com/in/rishi-kesavan-s-b36153326"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> </a> <a href= "https://www.instagram.com/rishi_.21_?dmpr=b2c5MzF5eHJyM2Nt"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white(https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> 
 
 ---
 <img src="https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square(https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square)" >
