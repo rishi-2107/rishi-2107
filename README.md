@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:064E3B,100:10B981&height=220&section=header&text=KENISIS&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:064E3B,100:10B981&height=220&section=header&text=RISHI KESAVAN &fontSize=75&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
-# RISHI KESAVAN
+# RISHI KESAVAN S
 
-### Full Stack Developer | Creative Thinker | Digital Builder
+### PURSUING ECE @ VIT CHENNAI | Full Stack Developer | Creative Thinker | Digital Builder
 
 <p>
 &#x20; <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Reality;Welcome+To+My+GitHub+Profile(https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=10B981\&center=true\&vCenter=true\&width=600\&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Reality;Welcome+To+My+GitHub+Profile)" >
@@ -88,11 +88,11 @@ I'm always interested in learning, collaborating and building new things.
 
 <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:064E3B,100:050505&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:10B981,50:064E3B,100:050505\&height=110\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:064E3B,100:050505&height=110&section=footer(https://capsule-render.vercel.app/api?type=waving\&color=0:10B981,50:064E3B,100:050505\&height=110\&section=footer)" width="100%" />
 
 **KENISIS © 2026 | Designed & Built by Rishi Kesavan**
 
-\<sub>Building the future, one project at a time.\</sub>
+<sub>Building the future, one project at a time. </sub>
 
-\</div>
+</div>
 
