@@ -7,10 +7,8 @@
 ### PURSUING ECE @ VIT CHENNAI | Full Stack Developer | Creative Thinker | Digital Builder
 
 <p>
-&#x20; <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Reality;Welcome+To+My+GitHub+Profile(https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=10B981\&center=true\&vCenter=true\&width=600\&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Reality;Welcome+To+My+GitHub+Profile)" >
+&#x20; <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Reality;Welcome+To+My+GitHub+Profile(https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=10B981\&center=true\&vCenter=true\&width=600\&lines=Building+Digital+Experiences;Developing+Modern+Web+Applications;Turning+Ideas+Into+Reality;Welcome+To+My+GitHub+Profile" >
 </p>
-
-
 
 
 </div>
@@ -39,7 +37,7 @@ I enjoy combining creative design with functional development to build meaningfu
 <a href="https://github.com/rishi-2107(https://github.com/rishi-2107)"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white(https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a> <a href="www.linkedin.com/in/rishi-kesavan-s-b36153326
 "> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> </a> <a href= "https://www.instagram.com/rishi_.21_?dmpr=b2c5MzF5eHJyM2Nt"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white(https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> 
 
-\</div>
+</div>
 ---
 
 <img src="https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square(https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square)" >
@@ -61,10 +59,6 @@ I enjoy combining creative design with functional development to build meaningfu
 <img src="https://img.shields.io/badge/04-GITHUB%20STATISTICS-065F46?style=flat-square(https://img.shields.io/badge/04-GITHUB%20STATISTICS-065F46?style=flat-square)" >
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rishi-2107&show_icons=true&theme=transparent&hide_border=true&title_color=10B981&icon_color=10B981&text_color=9CA3AF&bg_color=00000000](https://github-readme-stats.vercel.app/api?username=rishi-2107\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=10B981\&icon_color=10B981\&text_color=9CA3AF\&bg_color=00000000)" >
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishi-2107&layout=compact&theme=transparent&hide_border=true&title_color=10B981&text_color=9CA3AF&bg_color=00000000(https://github-readme-stats.vercel.app/api/top-langs/?username=rishi-2107\&layout=compact\&theme=transparent\&hide_border=true\&title_color=10B981\&text_color=9CA3AF\&bg_color=00000000)" >
 
 <img src="https://streak-stats.demolab.com?user=rishi-2107&theme=dark&hide_border=true&background=00000000&ring=10B981&fire=10B981&currStreakLabel=10B981(https://streak-stats.demolab.com?user=rishi-2107\&theme=dark\&hide_border=true\&background=00000000\&ring=10B981\&fire=10B981\&currStreakLabel=10B981)" width="75%" >
 
