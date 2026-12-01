@@ -1,8 +1,6 @@
-
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:064E3B,100:10B981&height=220&section=header&text=KENISIS&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn(https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:064E3B,100:10B981\&height=220\&section=header\&text=KENISIS\&fontSize=75\&fontColor=ffffff\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER\&descSize=18\&descAlignY=60\&animation=fadeIn)" width="100%" >
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:064E3B,100:10B981&height=220&section=header&text=KENISIS&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
 # RISHI KESAVAN
 
