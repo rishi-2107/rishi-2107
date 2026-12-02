@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:064E3B,100:10B981&height=220&section=header&text=RISHI%20KESAVAN&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 
-# RISHI KESAVAN S
-
 ### PURSUING ECE @ VIT CHENNAI | Full Stack Developer | Creative Thinker | Digital Builder
 
 <p>
@@ -37,6 +35,17 @@ I enjoy combining creative design with functional development to build meaningfu
 <a href="https://github.com/rishi-2107(https://github.com/rishi-2107)"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white(https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> </a> <a href="www.linkedin.com/in/rishi-kesavan-s-b36153326"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white(https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> </a> <a href= "https://www.instagram.com/rishi_.21_?dmpr=b2c5MzF5eHJyM2Nt"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white(https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> 
 
 ---
+## 🏢 Organization
+
+<div align="center">
+
+<a href="https://github.com/Kenisis">
+  <img src="https://img.shields.io/badge/Organization-Kenisis-6A5ACD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
 <img src="https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square(https://img.shields.io/badge/02-TECH%20STACK-065F46?style=flat-square)" >
 
 ### Frontend Development
@@ -50,6 +59,24 @@ I enjoy combining creative design with functional development to build meaningfu
 ### Database & Tools
 
 <p> <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode(https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" /> </p>
+
+### 🤖 AI & Machine Learning
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+</p>
+
+### ⚡ Electronics & Embedded Systems
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=arduino" />
+</p>
+
+### 🔧 Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ---
 <img src="https://img.shields.io/badge/04-GITHUB%20STATISTICS-065F46?style=flat-square(https://img.shields.io/badge/04-GITHUB%20STATISTICS-065F46?style=flat-square)" >
