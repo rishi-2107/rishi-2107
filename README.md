@@ -77,7 +77,11 @@ I enjoy combining creative design with functional development to build meaningfu
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=rishi-2107&theme=dark&hide_border=true&background=00000000&ring=10B981&fire=10B981&currStreakLabel=10B981(https://streak-stats.demolab.com?user=rishi-2107\&theme=dark\&hide_border=true\&background=00000000\&ring=10B981\&fire=10B981\&currStreakLabel=10B981)" width="75%" >
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=rishi-2107&theme=tokyonight&hide_border=true" />
 
 </div>
 
