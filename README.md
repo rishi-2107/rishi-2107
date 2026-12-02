@@ -28,7 +28,7 @@ I enjoy combining creative design with functional development to build meaningfu
 > "Think creatively. Build intelligently. Create something meaningful."
 
 ---
-## 🌐 CONNECT WITH ME
+<img src="https://img.shields.io/badge/05-CONNECT%20WITH%20ME-065F46?style=flat-square(https://img.shields.io/badge/05-CONNECT%20WITH%20ME-065F46?style=flat-square)" >
 
 <div align="center">
 
@@ -55,10 +55,6 @@ I enjoy combining creative design with functional development to build meaningfu
 ### Backend Development
 
 <p> <img src="https://skillicons.dev/icons?i=nodejs,express,python(https://skillicons.dev/icons?i=nodejs,express,python)" > </p>
-
-### Database & Tools
-
-<p> <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode(https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" /> </p>
 
 ### 🤖 AI & Machine Learning
 
@@ -88,18 +84,11 @@ I enjoy combining creative design with functional development to build meaningfu
 </div>
 
 ---
-
-<img src="https://img.shields.io/badge/05-CONNECT%20WITH%20ME-065F46?style=flat-square(https://img.shields.io/badge/05-CONNECT%20WITH%20ME-065F46?style=flat-square)" >
-
-<div align="center">
-
 I'm always interested in learning, collaborating and building new things.
-
 
 **Let's build something extraordinary together.**
 
 </div>
-
 ---
 
 <div align="center">
